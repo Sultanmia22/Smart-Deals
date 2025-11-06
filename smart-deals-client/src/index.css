@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: blue;
+  --color-secondary: teal;
+}
+
+.text-primary{
+  @apply bg-linear-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent
+}
+.btn-primary{
+  @apply bg-linear-to-r from-[#632EE3] to-[#9F62F2]
+}
+
+.nav-text{
+  @apply text-[18px] font-semibold 
+}
